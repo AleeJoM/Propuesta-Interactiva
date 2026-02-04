@@ -1,10 +1,12 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
+const baseUrl = process.env.BASE_URL ?? '/Propuesta-Interactiva/'
+
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/Propuesta-Interactiva/',
+  base: baseUrl,
   build: {
     // Fix CSP issues with GitHub Pages
     minify: 'terser',
